@@ -38,8 +38,8 @@ Diagramas de arquitetura de cada um: [emanueleborges.github.io/arquitetura](http
 
 ## Formação
 
-- Pós-graduação em Natural Language Processing — UFG (2025–2026, em andamento)
-- Pós-graduação em Machine Learning Engineering — FIAP (2025–2026, em andamento)
+- Pós-graduação em Natural Language Processing — UFG (2025–2026)
+- Pós-graduação em Machine Learning Engineering — FIAP (2025–2026)
 - Pós-graduação em Aplicativos Móveis Multiplataforma — Descomplica (2024–2025)
 - Bacharelado em Análise de Sistemas — FUCAPI
 
